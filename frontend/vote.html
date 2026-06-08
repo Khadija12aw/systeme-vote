@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Voter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🗳️ Effectuer votre vote</h1>
+</header>
+
+<div class="vote-container">
+
+    <input
+        type="text"
+        id="etudiantId"
+        placeholder="Votre identifiant étudiant">
+
+    <select id="candidatSelect"></select>
+
+    <button onclick="voter()">
+        Confirmer le vote
+    </button>
+
+    <p id="message"></p>
+
+    <a href="resultats.html">
+        <button class="result-btn">
+            Voir les résultats
+        </button>
+    </a>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
